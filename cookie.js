@@ -1,1 +1,1 @@
-alert("Cookie Exposure Test:\n" + document.cookie);
+alert("Cookie Exposure Tugas-UAS-KEAMANAN-SISTEM-INFORMASI:\n" + document.cookie);
