@@ -1,1 +1,1 @@
-alert("Cookie Exposure Tugas-UAS:\n" + document.cookie);
+alert("Cookie Exposure Test:\n" + document.cookie);
